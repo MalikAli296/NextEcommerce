@@ -1,0 +1,143 @@
+/* --- Page Container --- */
+.product-page-container {
+    max-width: 1100px;
+    margin: 40px auto; /* Center the container */
+    padding: 20px;
+    /* Optional: Ensure body background is light if not already global */
+    background-color: #f8f9fa; 
+}
+
+/* --- Main Card Layout (Image and Details Side-by-Side) --- */
+.product-card-detail {
+    display: flex;
+    background-color: #fff; /* White background for the card */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Soft shadow */
+    overflow: hidden;
+    min-height: 500px;
+}
+
+/* --- Image Section --- */
+.product-image-section {
+    flex: 1; 
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eee;
+}
+
+.product-main-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; 
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Details Section --- */
+.product-details-section {
+    flex: 1; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-brand-tag {
+    color: #0070f3; 
+    font-size: 0.9em;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.product-title {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* --- Price and Rating Bar --- */
+.product-price-rating-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.price-tag {
+    font-size: 2em;
+    font-weight: 800;
+    color: #e91e63;
+}
+
+.rating-tag {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #ffc107;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+/* --- Description Section --- */
+.section-heading {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* --- Action Button --- */
+.add-to-cart-button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: auto;
+}
+
+.add-to-cart-button:hover {
+    background-color: #218838;
+}
+
+/* --- Responsive Adjustments (for Mobile) --- */
+@media (max-width: 850px) {
+    .product-card-detail {
+        flex-direction: column;
+    }
+
+    .product-image-section,
+    .product-details-section {
+        padding: 20px;
+    }
+
+    .product-title {
+        font-size: 1.8em;
+    }
+    
+    .product-price-rating-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .price-tag {
+        margin-bottom: 10px;
+    }
+}

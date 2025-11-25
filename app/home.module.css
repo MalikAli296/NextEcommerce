@@ -1,0 +1,102 @@
+/* --- Container and Typography --- */
+.container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.title {
+    font-size: 2.8em;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* --- Navigation --- */
+.mainNav {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+}
+
+.navList {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navLink {
+    text-decoration: none;
+    color: #0070f3;
+    font-weight: 600;
+    font-size: 1.05em;
+    padding: 5px 10px;
+    transition: color 0.3s, background-color 0.3s;
+    border-radius: 4px;
+}
+
+.navLink:hover {
+    color: #005bb5;
+    background-color: #f0f8ff;
+}
+
+/* --- Search Section (Input and Button) --- */
+.searchSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.searchInput {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px 15px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.searchInput:focus {
+    border-color: #0070f3;
+    box-shadow: 0 0 5px rgba(0, 112, 243, 0.5);
+    outline: none;
+}
+
+.searchButton {
+    /* Styles for the Link component acting as a button */
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    background-color: #198754; /* Success green */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    text-align: center;
+    cursor: pointer;
+}
+
+.searchButton:hover {
+    background-color: #157347;
+}
